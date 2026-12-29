@@ -4,7 +4,7 @@ export const SITE = {
   phone: "+6281548300288",
   phoneDisplay: "+62 815 4830 0288",
   url: "https://wruhantojati.com",
-  linkedin: "https://linkedin.com/in/wrjati",
+  linkedin: "https://www.linkedin.com/in/wjati/",
   behance: "https://www.behance.net/wruhantojati",
   dribbble: "https://dribbble.com/wruhantojati",
 } as const;
