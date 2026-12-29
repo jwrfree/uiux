@@ -33,8 +33,8 @@ const PROJECTS_MAP: Record<string, ProjectDetails> = {
 
 const CONTACT_INFO = {
   email: "wruhantojati@gmail.com",
-  linkedin: "https://linkedin.com/in/wrjati",
-  linkedinLabel: "linkedin.com/in/wrjati",
+  linkedin: "https://www.linkedin.com/in/wjati/",
+  linkedinLabel: "linkedin.com/in/wjati/",
 };
 
 const CONTACT_TAG = "[SHOW_CONTACT]";
