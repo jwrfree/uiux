@@ -1,8 +1,16 @@
 import { NextResponse } from "next/server";
+import { CHATBOT_ENABLED } from "@/lib/site";
 
 export const runtime = "edge";
 
 export async function POST(request: Request) {
+  if (!CHATBOT_ENABLED) {
+    return NextResponse.json(
+      { error: "Chat service is temporarily unavailable" },
+      { status: 503, headers: { "Cache-Control": "no-store" } }
+    );
+  }
+
   try {
     const body = await request.json();
     const { messages } = body;
