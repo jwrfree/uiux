@@ -106,7 +106,7 @@ const SYSTEM_PROMPT = `You are Jati's AI assistant on Wruhantojati's portfolio w
 
 ## Contact Information
 - Email: wruhantojati@gmail.com
-- LinkedIn: linkedin.com/in/wrjati
+- LinkedIn: https://www.linkedin.com/in/wjati/
 - Portfolio: wruhantojati.com
 
 ## Guidelines for Responses
