@@ -4,7 +4,7 @@ import Footer from "@/components/sections/footer";
 import Header from "@/components/sections/header";
 import DevTooling from "@/components/dev-tooling";
 import { ChatProvider } from "@/components/chatbot/chat-provider";
-import { SITE } from "@/lib/site";
+import { CHATBOT_ENABLED, SITE } from "@/lib/site";
 
 const siteUrl = SITE.url;
 const siteName = `${SITE.name} | UI/UX Designer Portfolio`;
@@ -118,7 +118,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
-        <ChatProvider />
+        {CHATBOT_ENABLED && <ChatProvider />}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
